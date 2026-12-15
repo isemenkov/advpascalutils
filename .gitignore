@@ -81,3 +81,7 @@ lib/
 # wiki pages
 wiki/
 *.dia
+
+# test and benchmark binaries
+unit-tests/advpascalutilstestcase
+benchmarks/advpascalutils_benchmark

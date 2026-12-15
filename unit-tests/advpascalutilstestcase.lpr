@@ -3,14 +3,17 @@ program advpascalutilstestcase;
 {$mode objfpc}{$H+}
 
 uses
-  Interfaces, Forms, GuiTestRunner, testcase_actionmanager,
-  testcase_eventmanager;
+  Classes, consoletestrunner, testcase_actionmanager, testcase_eventmanager;
 
-{$R *.res}
+var
+  App : TTestRunner;
 
 begin
-  Application.Initialize;
-  Application.CreateForm(TGuiTestRunner, TestRunner);
-  Application.Run;
+  DefaultFormat := fPlain;
+  DefaultRunAllTests := True;
+  App := TTestRunner.Create(nil);
+  App.Initialize;
+  App.Title := 'AdvPascalUtils unit tests';
+  App.Run;
+  App.Free;
 end.
-

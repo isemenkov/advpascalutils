@@ -99,6 +99,8 @@
             <MainSource>MainSource</MainSource>
         </DelphiCompile>
         <DCCReference Include="..\source\advutils.action.pas"/>
+        <DCCReference Include="..\source\advutils.event.pas"/>
+        <DCCReference Include="src\testhelpers.pas"/>
         <DCCReference Include="src\testcase_actionmanager.pas">
             <Form>$R *.RES</Form>
         </DCCReference>
